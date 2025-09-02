@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Miguel Tankeu</title>
+    <!-- On inclut Tailwind CSS pour un design moderne -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a202c;
+            color: #e2e8f0;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <!-- En-tête -->
+    <header class="bg-gray-800 shadow-lg py-4">
+        <nav class="container mx-auto px-4 flex justify-between items-center">
+            <a href="#" class="text-3xl font-bold text-white">
+                <span class="text-blue-500">M</span>IGUEL <span class="text-blue-500">T</span>ANKEU
+            </a>
+            <div class="space-x-4">
+                <a href="#" class="text-gray-300 hover:text-white transition duration-300">Accueil</a>
+                <a href="#propos" class="text-gray-300 hover:text-white transition duration-300">À propos</a>
+                <a href="#portfolio" class="text-gray-300 hover:text-white transition duration-300">Portfolio</a>
+                <a href="#contact" class="bg-blue-600 text-white py-2 px-4 rounded-full hover:bg-blue-700 transition duration-300">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Section principale - À propos de moi -->
+    <main id="propos" class="flex-grow flex flex-col items-center justify-center text-center py-20 px-4">
+        <div class="max-w-3xl">
+            <h1 class="text-5xl font-bold text-white mb-4">
+                Salut, je suis Miguel Tankeu
+            </h1>
+            <p class="text-lg text-gray-400 mb-8">
+                Développeur web passionné, spécialisé dans la création d'interfaces utilisateur intuitives et de sites web performants.
+            </p>
+            <div class="space-x-4">
+                <a href="#contact" class="bg-blue-600 text-white text-lg py-3 px-8 rounded-full font-semibold hover:bg-blue-700 transition duration-300">
+                    Me contacter
+                </a>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Section Portfolio -->
+    <section id="portfolio" class="bg-gray-900 py-16 px-4">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold text-white mb-10">Mes Projets</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Projet 1 -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-semibold text-white mb-2">Projet 1</h3>
+                    <p class="text-gray-400">Description du projet 1. Un site web moderne et réactif.</p>
+                </div>
+                <!-- Projet 2 -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-semibold text-white mb-2">Projet 2</h3>
+                    <p class="text-gray-400">Description du projet 2. Une application web interactive.</p>
+                </div>
+                <!-- Projet 3 -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-semibold text-white mb-2">Projet 3</h3>
+                    <p class="text-gray-400">Description du projet 3. Un jeu développé avec JavaScript.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="bg-gray-800 py-16 px-4">
+        <div class="container mx-auto text-center max-w-lg">
+            <h2 class="text-4xl font-bold text-white mb-10">Contactez-moi</h2>
+            <!-- Formulaire Formspree -->
+            <form action="https://formspree.io/f/VOTRE_ID_FORMSPREE" method="POST" class="space-y-6">
+                <!-- Remplacez 'VOTRE_ID_FORMSPREE' par l'ID de votre formulaire Formspree -->
+                <div>
+                    <input type="text" name="name" placeholder="Votre nom" required class="w-full p-3 rounded-lg bg-gray-700 text-white border border-gray-600 focus:outline-none focus:border-blue-500">
+                </div>
+                <div>
+                    <input type="email" name="email" placeholder="Votre email" required class="w-full p-3 rounded-lg bg-gray-700 text-white border border-gray-600 focus:outline-none focus:border-blue-500">
+                </div>
+                <div>
+                    <textarea name="message" placeholder="Votre message" rows="6" required class="w-full p-3 rounded-lg bg-gray-700 text-white border border-gray-600 focus:outline-none focus:border-blue-500"></textarea>
+                </div>
+                <div>
+                    <button type="submit" class="w-full bg-blue-600 text-white text-lg py-3 rounded-full font-semibold hover:bg-blue-700 transition duration-300">
+                        Envoyer
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+    
+    <!-- Pied de page -->
+    <footer class="bg-gray-900 text-gray-500 py-6 text-center">
+        <div class="container mx-auto px-4">
+            <p>&copy; 2025 Miguel Tankeu. Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+</html>
